@@ -1,0 +1,14 @@
+{
+  "name": "cfo-script-and-docs-fixes",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "preview:forum": "node scripts/mock-forum-server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "deploy": "npm test && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.148.0"
+  }
+}

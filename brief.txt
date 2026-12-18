@@ -1,0 +1,26 @@
+Projeto 02 -- Central de Correções
+
+Ideia principal: Tirar do fórum as postagens de correções de scripts/documentos e passar para um formulário HTML.
+
+Basicamente, o formulário reuniria esses dois tópicos fazendo a distinção entre correção de Aulas, Avaliações ou de documentos/scripts. Envia pra uma planilha. Outra aba do mesmo site, através do fornecimento de um token que vai ficar registrado na planilha, usuários portadores do token conseguem aprovar / reprovar as sugestões.
+
+Tópico atual:
+CORREÇÕES DE DOCUMENTOS/SCRIPTS
+
+Saudações, Goufix!
+
+Tópico destinado à correção de scripts ou documentos internos com o intuito de manter nossas estruturas internas sempre atualizadas.
+
+Modelo de postagem
+
+Nick: Goufix
+Número de ordem: 000
+( ) Script ( ) Documento
+
+Local da Correção: Regimento Interno.
+
+Síntese: Adequação ao Código de Conduta Militar.
+
+Trecho atual: Militares que forem expulsos receberão 200 medalhas efetivas negativas.
+
+Trecho corrigido: Militares que forem expulsos receberão 100 medalhas efetivas negativas.

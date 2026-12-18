@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cfo-script-and-docs-fixes",
+  "compatibility_date": "2026-10-08",
+  "observability": {
+    "enabled": true
+  },
+  "routes": [
+    {
+      "pattern": "cfo-script-and-docs-fixes.goufix.dev",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "directory": "public"
+  }
+}
